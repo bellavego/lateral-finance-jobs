@@ -2,29 +2,27 @@
 
 Investment banking, sales and trading, private equity, hedge fund, asset management and equity research roles that need 2 to 5 years of experience: the lateral market for analysts moving after their first stint.
 
-**709 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-search).
+**709 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (13)](#new-in-the-last-3-days-13)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 13 newest roles here now ([titles](#new-in-the-last-3-days-13)).
 
 **Closing in the next 14 days (5 jobs)**
 
-- **Dec 31** · [Asset Manager](https://www.bellavego.com/jobs/masshousing-asset-manager-ee3dbf6?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · MassHousing · Boston, MA
-- **Dec 31** · [Associate, Corporate Banking](https://www.bellavego.com/jobs/bmo-capital-markets-associate-corporate-banking-6a0f632?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · New York, NY +1
-- **Jan 13** · [CM VP-IC Investment Banking I](https://www.bellavego.com/jobs/bmo-capital-markets-cm-vp-ic-investment-banking-i-fcc9f1b?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · New York, NY
-- **Jan 14** · [Specialist II-IC Asset Management Portfolio Management](https://www.bellavego.com/jobs/bmo-capital-markets-specialist-ii-ic-asset-management-portfolio-management-1396943?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · Denver, CO · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.closing-more)
+- **Dec 31** · [Asset Manager](https://www.bellavego.com/jobs/masshousing-asset-manager-ee3dbf6?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · MassHousing · Boston, MA · $80K-$105K a year
+- **Dec 31** · [Associate, Corporate Banking](https://www.bellavego.com/jobs/bmo-capital-markets-associate-corporate-banking-6a0f632?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · New York, NY +1 · $165K a year
+- **Jan 13** · [CM VP-IC Investment Banking I](https://www.bellavego.com/jobs/bmo-capital-markets-cm-vp-ic-investment-banking-i-fcc9f1b?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · New York, NY · $260K a year
+- **Jan 14** · [Specialist II-IC Asset Management Portfolio Management](https://www.bellavego.com/jobs/bmo-capital-markets-specialist-ii-ic-asset-management-portfolio-management-1396943?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-closing) · BMO Capital Markets · Denver, CO · $65K-$140K a year · [1 more at BMO Capital Markets](https://www.bellavego.com/firms/bmo-capital-markets?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.closing-more)
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (13)](#new-in-the-last-3-days-13)
 
 **Newest free jobs**
 
 - [Senior Associate (2027) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-senior-associate-2027-investment-team-02295b0?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Capital Southwest · Dallas, TX · posted Dec 28
 - [Ventures Associate](https://www.bellavego.com/jobs/plug-and-play-ventures-associate-dd2bd17?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Plug and Play · Washington, College Station · posted Dec 28
-- [Equity Research Analyst/ Associate - Medical Technology & Devices](https://www.bellavego.com/jobs/bank-of-america-equity-research-analyst-associate-medical-technology-devices-7a788f7?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Bank of America · New York, NY · posted Dec 28
-- [Senior Analyst, Registration & Disclosures, AVP - State Street Investment…](https://www.bellavego.com/jobs/state-street-senior-analyst-registration-disclosures-avp-state-street-investment-ma-a5d2252?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · State Street · Boston, MA · posted Dec 28
-- [Quantitative Analyst - Cash Equities Electronic Execution VP](https://www.bellavego.com/jobs/citigroup-quantitative-analyst-cash-equities-electronic-execution-vp-3355135?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Citigroup · New York, NY · posted Dec 28
-
-**A free account opens 13 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-13). Sign in with Google, no card.
+- [Equity Research Analyst/ Associate - Medical Technology & Devices](https://www.bellavego.com/jobs/bank-of-america-equity-research-analyst-associate-medical-technology-devices-7a788f7?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Bank of America · New York, NY · $110K-$175K a year · posted Dec 28
+- [Senior Analyst, Registration & Disclosures, AVP - State Street Investment…](https://www.bellavego.com/jobs/state-street-senior-analyst-registration-disclosures-avp-state-street-investment-ma-a5d2252?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · State Street · Boston, MA · $70K-$130K a year · posted Dec 28
+- [Quantitative Analyst - Cash Equities Electronic Execution VP](https://www.bellavego.com/jobs/citigroup-quantitative-analyst-cash-equities-electronic-execution-vp-3355135?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-free) · Citigroup · New York, NY · $520K a year · posted Dec 28
 
 **Closest lists:** [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs)
 
@@ -32,7 +30,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (1
 
 **Employers with the most open roles:** Goldman Sachs (32), Citigroup (28), JPMorgan Chase (18), Morgan Stanley (15), Houlihan Lokey (13), Raymond James (12). 420 postings state pay and 10 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -504,4 +502,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/lateral-finance-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/lateral-finance-jobs/issues/new).
