@@ -2,7 +2,7 @@
 
 Investment banking, sales and trading, private equity, hedge fund, asset management and equity research roles that need 2 to 5 years of experience: the lateral market for analysts moving after their first stint.
 
-**1,003 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-search).
+**1,002 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 75 newest roles here now ([titles](#new-in-the-last-3-days-75)).
 
@@ -448,7 +448,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [First Horizon](https://www.bellavego.com/firms/first-horizon?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.firm) | [Financial Advisor II](https://www.bellavego.com/jobs/first-horizon-financial-advisor-ii-710ef6e?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.role) | Mobile, AL | 4+ yrs |  | Dec 17 | [Apply](https://www.bellavego.com/jobs/first-horizon-financial-advisor-ii-710ef6e?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.apply) |
 | [Waverly Advisors](https://www.bellavego.com/firms/waverly-advisors?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.firm) | [Client Service Associate](https://www.bellavego.com/jobs/waverly-advisors-client-service-associate-4949d39?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.role) | New Orleans, LA | 2+ yrs |  | Dec 17 | [Apply](https://www.bellavego.com/jobs/waverly-advisors-client-service-associate-4949d39?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.apply) |
 
-…and 621 more on [BellAveGo](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.more).
+…and 620 more on [BellAveGo](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.more).
 
 ## New in the last 3 days (75)
 
@@ -486,9 +486,9 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**1,138 open postings from 338 employers on our board** (1,078 different jobs; some are posted once per office).
+**1,137 open postings from 338 employers on our board** (1,077 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** Citigroup (40), Goldman Sachs (35), JPMorgan Chase (33), Raymond James (31), Morgan Stanley (25), US Bank (21). 619 postings state pay and 14 state a closing date.
+**Employers with the most open roles:** Citigroup (40), Goldman Sachs (35), JPMorgan Chase (33), Raymond James (31), Morgan Stanley (25), US Bank (21). 618 postings state pay and 14 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-finance-jobs/issues/new?template=role.yml).
 
