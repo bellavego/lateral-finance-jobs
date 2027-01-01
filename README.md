@@ -25,12 +25,6 @@ Jump to: [New in the last 3 days (64)](#new-in-the-last-3-days-64)
 
 **Closest lists:** [Investment Banking Jobs](https://github.com/bellavego/investment-banking-jobs) · [Private Equity Jobs and Internships](https://github.com/bellavego/private-equity-jobs) · [New York City Finance Jobs](https://github.com/bellavego/nyc-finance-jobs)
 
-**1,100 open postings from 329 employers on our board** (1,035 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Goldman Sachs (35), JPMorgan Chase (32), Citigroup (28), Raymond James (28), Morgan Stanley (26), US Bank (21). 548 postings state pay and 11 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## More closing dates
 
 | Closes | Employer | Roles |
@@ -485,6 +479,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Portfolio Strategist | New York, NY | 5+ yrs | [Opens Jan 2](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ffcc279&utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.locked-trial) |
 
 …and 39 more on [BellAveGo](https://www.bellavego.com/finance/experienced?utm_source=github&utm_medium=list&utm_campaign=lateral-finance-jobs&utm_content=lateral-finance-jobs.more-new).
+
+## This list in numbers
+
+**1,100 open postings from 329 employers on our board** (1,035 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Goldman Sachs (35), JPMorgan Chase (32), Citigroup (28), Raymond James (28), Morgan Stanley (26), US Bank (21). 548 postings state pay and 11 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/lateral-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
